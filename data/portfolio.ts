@@ -98,7 +98,7 @@ export const projects = [
       "Tailwind CSS",
       "Shadcn UI",
     ],
-    url: "https://marketing-agency-kappa-nine.vercel.app/",
+    url: "https://sayeedul-islam-talukder-marketing-agency.vercel.app/",
   },
   {
     title: "IMS",
