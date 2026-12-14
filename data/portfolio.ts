@@ -96,7 +96,7 @@ export const projects = [
       "React",
       "TypeScript",
       "Tailwind CSS",
-      "Shadcn UI",
+      "Shadcn UIs",
     ],
     url: "https://sayeedul-islam-talukder-marketing-agency.vercel.app/",
   },
