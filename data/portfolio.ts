@@ -7,6 +7,14 @@ export const profile = {
   //   "Backend Development",
   //   "Full Stack Development",
   // ],
+  skills: [
+    "React",
+    "Next.js",
+    "TypeScript",
+    "Node.js",
+    "PostgreSQL",
+    "REST APIs",
+  ],
   heroText:
     "Building Scalable Applications Through Clean Code & Thoughtful Engineering.",
   heroDescription:
