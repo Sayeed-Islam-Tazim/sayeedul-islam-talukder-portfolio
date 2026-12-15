@@ -2,17 +2,21 @@ export const profile = {
   name: "Sayeedul Islam Talukder",
   firstName: "Sayeedul",
   role: "Software Engineer (Full Stack Developer)",
-  specialties: [
-    "Frontend Development",
-    "Backend Development",
-    "Full Stack Development",
-  ],
+  // specialties: [
+  //   "Frontend Development",
+  //   "Backend Development",
+  //   "Full Stack Development",
+  // ],
+  heroText:
+    "Building Scalable Applications Through Clean Code & Thoughtful Engineering.",
+  heroDescription:
+    "Full Stack Software Engineer specializing in React, Next.js, TypeScript, Node.js, and PostgreSQL. I build responsive user experiences, reliable APIs, and maintainable backend systems.",
   resumeUrl:
-    "https://docs.google.com/document/d/15eSH71xkV1ZJ1ScJwhzjqA8FvhwI5QCkf1U7kDVY06w/export?format=pdf",
+    "https://docs.google.com/document/d/15eSH71xkV1ZJ1ScJwhzjqA8FvhwI5QCkf1U7kDVY06w/preview?format=pdf",
   about: [
-    "Hi, I'm Sayeedul Islam Talukder, a Full Stack Software Developer with over 4 years of professional experience, beginning in July 2022. I have contributed to three major projects and several smaller initiatives, building and maintaining scalable, reliable, and user-focused software applications.",
-      "My expertise spans both frontend and backend development, with a strong focus on designing intuitive user interfaces, developing robust server-side functionality, building RESTful APIs, and managing database-driven applications. I prioritize clean, maintainable code, responsive design, application performance, and seamless integration between different system components.",
-      "I have hands-on experience working with modern web technologies and developing dynamic features that address real-world business requirements. I value problem-solving, continuous learning, and collaboration, and I am passionate about leveraging technology to build efficient software solutions that deliver meaningful user experiences and long-term business value.",
+    "Hi, I'm Sayeedul Islam Talukder, a Full Stack Software Engineer with 4+ years of professional experience, building and maintaining scalable web applications, REST APIs, and database-driven systems. I have contributed to three major projects and several smaller initiatives, building and maintaining scalable, reliable, and user-focused software applications.",
+    "My expertise spans both frontend and backend development, with a strong focus on designing intuitive user interfaces, developing robust server-side functionality, building RESTful APIs, and managing database-driven applications. I prioritize clean, maintainable code, responsive design, application performance, and seamless integration between different system components.",
+    "I have hands-on experience working with modern web technologies and developing dynamic features that address real-world business requirements. I value problem-solving, continuous learning, and collaboration, and I am passionate about leveraging technology to build efficient software solutions that deliver meaningful user experiences and long-term business value.",
   ],
   socialLinks: {
     linkedin: "https://www.linkedin.com/in/islamsayeed13/",

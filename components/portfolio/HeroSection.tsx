@@ -31,7 +31,8 @@ export default function HeroSection() {
       api.off("select", updateSelected);
     };
   }, [api]);
-
+const heroText = profile?.heroText ?? "";
+const midpoint = Math.ceil(heroText.length / 2);
   return (
     <section id="section-header" className="scroll-mt-24">
       <div className="hero relative flex min-h-[400px] items-center overflow-hidden rounded-xl">
@@ -83,16 +84,23 @@ export default function HeroSection() {
             Currently Working as a {profile.role}
           </p>
 
-          <Link
-            href={profile.resumeUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="mt-5 inline-flex rounded-lg border border-gray-600 bg-gray-800 px-5 py-3 text-sm font-medium hover:bg-gray-700"
-          >
-            My Resume
-          </Link>
-
-          <p className="mt-6 text-sm font-bold sm:text-base">
+          <div className="flex flex-wrap gap-3">
+            <Link
+              href={profile.resumeUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-5 inline-flex rounded-lg border border-gray-600 bg-gray-800 px-5 py-3 text-sm font-medium hover:bg-gray-700"
+            >
+              My Resume
+            </Link>
+            <Link
+              href="#section-footer"
+              className="mt-5 inline-flex rounded-lg border border-gray-600 bg-gray-800 px-5 py-3 text-sm font-medium hover:bg-gray-700"
+            >
+              Contact Me
+            </Link>
+          </div>
+          {/* <p className="mt-6 text-sm font-bold sm:text-base">
             {profile.specialties.map((specialty, index) => (
               <span
                 key={specialty}
@@ -102,7 +110,15 @@ export default function HeroSection() {
                 {specialty}
               </span>
             ))}
+          </p> */}
+          <p className="mt-6 text-sm font-bold sm:text-lg">
+            {profile.heroText.substring(0, midpoint)}
+            <span className="text-blue-500">
+              {" "}
+              {profile.heroText.substring(midpoint)}
+            </span>
           </p>
+          <p className="mt-4 text-base sm:text-lg">{profile.heroDescription}</p>
         </div>
 
         {heroImages.length > 1 && (
